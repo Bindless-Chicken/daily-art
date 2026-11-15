@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-14T00:34:14.767Z",
+  "generatedAt": "2026-11-15T00:39:07.029Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -11236,6 +11236,86 @@
             "https://id.rijksmuseum.nl/221532"
           ],
           "imageUrl": "https://iiif.micr.io/MRRMU/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "number": 138,
+      "title": "Daily Art #138 — Interior of church",
+      "answer": {
+        "id": "20065886",
+        "name": "Gezicht in de Oude Kerk te Delft vanuit het koor richting portaal",
+        "timespan": "1660 - 1690",
+        "artist": "attributed to Cornelis de Man",
+        "material": "oil on canvas",
+        "dimensions": "depth 6.5 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221361"
+        ],
+        "imageUrl": "https://iiif.micr.io/uKESz/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200476947",
+          "name": "Iconoclasm in a Church",
+          "timespan": "1630",
+          "artist": "Dirck van Delen",
+          "material": "oil on panel",
+          "dimensions": "height 50 cm x width 67 cm",
+          "exhibitScript": "A man on a ladder has placed a noose around the neck of a statue of a saint, while below three men stand ready to topple it from its socle. At the right a statue has been brutally hacked in half. In August 1566 fanatic Protestants destroyed altarpieces, statues and sacred vessels used for the Catholic Mass in countless churches throughout the Netherlands. It was a black day in Dutch history, and one rarely depicted in art.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221361",
+            "https://id.rijksmuseum.nl/2218112"
+          ],
+          "imageUrl": "https://iiif.micr.io/BcCZY/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200108523",
+          "name": "The Holy Kinship",
+          "timespan": "c. 1495",
+          "artist": "workshop of Geertgen tot Sint Jans",
+          "material": "oil on panel",
+          "dimensions": "support: height 137.2 cm x width 105.8 cm",
+          "exhibitScript": "Christ’s next of kin are gathered in an imaginary medieval church. The term for such a scene derives from the word for a blood relation. At left, the Virgin (in blue) is seated with Jesus on her lap beside her mother, Anne. Behind them stand their husbands, Joachim and Joseph. At right sits Mary’s cousin Elizabeth with her son, John the Baptist.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221361",
+            "https://id.rijksmuseum.nl/221370",
+            "https://id.rijksmuseum.nl/221707",
+            "https://id.rijksmuseum.nl/221708"
+          ],
+          "imageUrl": "https://iiif.micr.io/QTcEa/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20065874",
+          "name": "A Service in the Geertekerk, Utrecht",
+          "timespan": "1852",
+          "artist": "Johannes Bosboom",
+          "material": "oil on canvas",
+          "dimensions": "depth 10.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221361",
+            "https://id.rijksmuseum.nl/2216285"
+          ],
+          "imageUrl": "https://iiif.micr.io/DtBmd/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
