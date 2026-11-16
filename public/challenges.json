@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T00:39:07.029Z",
+  "generatedAt": "2026-11-16T00:42:08.837Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -11316,6 +11316,82 @@
             "https://id.rijksmuseum.nl/2216285"
           ],
           "imageUrl": "https://iiif.micr.io/DtBmd/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "number": 139,
+      "title": "Daily Art #139 — Anonymous historical person portrayed",
+      "answer": {
+        "id": "20028488",
+        "name": "Portrait of a Young Man",
+        "timespan": "1750 - 1850",
+        "artist": "manner of Filippino Lippi",
+        "material": "undefined",
+        "dimensions": "depth 7.5 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221382"
+        ],
+        "imageUrl": "https://iiif.micr.io/HosQn/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20026794",
+          "name": "Portrait of a Nobleman in Armor",
+          "timespan": "1540 - 1560",
+          "artist": "anonymous",
+          "material": "oil on canvas",
+          "dimensions": "depth 8.3 cm",
+          "exhibitScript": "Brescian school, attributed to Giovanni Moroni. Portrait of a man in armour, c. 1550. From the Augusteum, Oldenburg. Presented by a group of members of the Vereniging Rembrandt, 1925.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221217",
+            "https://id.rijksmuseum.nl/221382"
+          ],
+          "imageUrl": "https://iiif.micr.io/bpdjX/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027699",
+          "name": "Portrait of a Woman",
+          "timespan": "1450 - 1470",
+          "artist": "circle of Giovanni Bellini",
+          "material": "oil on panel",
+          "dimensions": "depth 4.2 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221382"
+          ],
+          "imageUrl": "https://iiif.micr.io/wFEYq/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20028792",
+          "name": "Portret van een man",
+          "timespan": "1930 - 1940",
+          "artist": "Han van Meegeren",
+          "material": "oil on canvas",
+          "dimensions": "depth 3 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221382"
+          ],
+          "imageUrl": "https://iiif.micr.io/DOJyj/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
