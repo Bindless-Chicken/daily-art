@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T00:36:22.310Z",
+  "generatedAt": "2026-11-18T00:36:59.316Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -11479,6 +11479,88 @@
             "https://id.rijksmuseum.nl/221645"
           ],
           "imageUrl": "https://iiif.micr.io/TwvEJ/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "number": 141,
+      "title": "Daily Art #141 — Girl (child between toddler and youth)",
+      "answer": {
+        "id": "20026765",
+        "name": "De klompjes",
+        "timespan": "1884 - 1885",
+        "artist": "George Hendrik Breitner",
+        "material": "oil on canvas",
+        "dimensions": "depth 12 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221173",
+          "https://id.rijksmuseum.nl/2211996",
+          "https://id.rijksmuseum.nl/221304"
+        ],
+        "imageUrl": "https://iiif.micr.io/GaLaV/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20027584",
+          "name": "'The Little Seamstress'",
+          "timespan": "1850 - 1888",
+          "artist": "Jozef Israëls",
+          "material": "oil on canvas",
+          "dimensions": "depth 13 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221304",
+            "https://id.rijksmuseum.nl/221812"
+          ],
+          "imageUrl": "https://iiif.micr.io/JUkbH/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200109391",
+          "name": "Woman with a Child in a Pantry",
+          "timespan": "c. 1656 - c. 1660",
+          "artist": "Pieter de Hooch",
+          "material": "oil on canvas",
+          "dimensions": "height 65 cm x width 60.5 cm",
+          "exhibitScript": "A maidservant shows a little boy the contents of her jug. At that time, all children wore dresses with walking reins to hold onto them while they learned to walk. De Hooch was renowned for his views through one space to another. He depicted two here: one to the\r\ncellar and another to the front room, where he painted the daylight streaming in pure white.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221304",
+            "https://id.rijksmuseum.nl/221397",
+            "https://id.rijksmuseum.nl/221957"
+          ],
+          "imageUrl": "https://iiif.micr.io/DSKRH/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107931",
+          "name": "Still Life with Dead Peacocks",
+          "timespan": "c. 1639",
+          "artist": "Rembrandt van Rijn",
+          "material": "oil on canvas",
+          "dimensions": "height 145 cm x width 135.5 cm",
+          "exhibitScript": "In Rembrandt’s time, peacocks were eaten by the well-to-do: the meat was incorporated into meat pies, among other dishes. Immediately after being killed, the birds were hung to bleed out, as Rembrandt shows us in this storeroom. He was doubtless captivated by the plumage’s splendid marks, the riot of colours: blue, green and yellow ochre.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221304",
+            "https://id.rijksmuseum.nl/221314",
+            "https://id.rijksmuseum.nl/221315"
+          ],
+          "imageUrl": "https://iiif.micr.io/vBXKy/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
