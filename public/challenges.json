@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18T00:36:59.316Z",
+  "generatedAt": "2026-11-26T00:35:42.690Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -11561,6 +11561,85 @@
             "https://id.rijksmuseum.nl/221315"
           ],
           "imageUrl": "https://iiif.micr.io/vBXKy/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "number": 142,
+      "title": "Daily Art #142 — Historical persons - BB - woman",
+      "answer": {
+        "id": "200105905",
+        "name": "Portraits of Surinamese Girls",
+        "timespan": "c. 1810",
+        "artist": "anonymous",
+        "material": "undefined",
+        "dimensions": "height 8.9 cm x width 6.2 cm x weight 65.2 g",
+        "exhibitScript": "We may not know the identities of these women, but their status is apparent from their clothing, jewellery, and the existence of portraits depicting them. They must have been free women who held positions in Surinamese society. One of them wears a white-cotton angisa, a headscarf folded in a special way. It was worn by enslaved women as well as free women of colour.",
+        "tags": [
+          "https://id.rijksmuseum.nl/221173"
+        ],
+        "imageUrl": "https://iiif.micr.io/WTgck/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200108304",
+          "name": "Girl in a White Kimono",
+          "timespan": "1894",
+          "artist": "George Hendrik Breitner (mentioned on object)",
+          "material": "oil on canvas",
+          "dimensions": "height 59 cm x width 57 cm x depth 11 cm",
+          "exhibitScript": "The model for this painting was called Geesje Kwak, then a sixteen-year-old housemaid from Amsterdam. She is dressed in a Japanese kimono, a popular subject for Breitner. He made thirteen paintings of girls in kimonos, inspired by Japanese prints, which he as well collected. However, for Europeans, wearing Asian clothing since long also had a sexual inference.",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211231",
+            "https://id.rijksmuseum.nl/221173",
+            "https://id.rijksmuseum.nl/2212768",
+            "https://id.rijksmuseum.nl/221595",
+            "https://id.rijksmuseum.nl/221596"
+          ],
+          "imageUrl": "https://iiif.micr.io/cQMKz/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027475",
+          "name": "Portrait of Mertijntje van Ceters (1609-24)",
+          "timespan": "1623",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "outer size: depth 5.2 cm (support incl. frame)",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221173"
+          ],
+          "imageUrl": "https://iiif.micr.io/tGtBk/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20029234",
+          "name": "Elisabeth I (1533-1603), koningin van Engeland",
+          "timespan": "1550 - 1599",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "depth 5.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221173"
+          ],
+          "imageUrl": "https://iiif.micr.io/OmhQF/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
