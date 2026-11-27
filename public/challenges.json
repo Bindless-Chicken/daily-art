@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T00:35:42.690Z",
+  "generatedAt": "2026-11-27T00:36:29.412Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -11640,6 +11640,96 @@
             "https://id.rijksmuseum.nl/221173"
           ],
           "imageUrl": "https://iiif.micr.io/OmhQF/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "number": 143,
+      "title": "Daily Art #143 — Historical persons - BB - woman",
+      "answer": {
+        "id": "20025684",
+        "name": "Portrait of Maria de Witte Françoisdr (1616-70)",
+        "timespan": "1661",
+        "artist": "Jan Mijtens (signed by artist)",
+        "material": "oil on canvas",
+        "dimensions": "outersize: depth 7.8 cm (support incl. frame)",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221173"
+        ],
+        "imageUrl": "https://iiif.micr.io/CxMpH/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200109346",
+          "name": "Portrait of a Couple in a Landscape, probably Isaac Abrahamsz Massa (1586-1643) and Beatrix van der Laen (1592-1639)",
+          "timespan": "c. 1622",
+          "artist": "Frans Hals",
+          "material": "oil on canvas",
+          "dimensions": "support: height 140 cm x width 166.5 cm",
+          "exhibitScript": "It was rare for a married couple to be portrayed lifesize and together in a single painting, and even more so in such an intimate and joyful manner. The patron would have had to have been receptive to such innovation. The close friendship between Hals and the newlywed couple, presumably Isaac Abrahamsz Massa and Beatrix van der Laen, likely played a crucial role in facilitating the creation of this audacious portrait.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221173",
+            "https://id.rijksmuseum.nl/221177",
+            "https://id.rijksmuseum.nl/221205",
+            "https://id.rijksmuseum.nl/221221",
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221317",
+            "https://id.rijksmuseum.nl/221930",
+            "https://id.rijksmuseum.nl/221931"
+          ],
+          "imageUrl": "https://iiif.micr.io/kMSwz/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027379",
+          "name": "Pierre de Moucheron (1508-67), his Wife Isabeau de Gerbier, their eighteen Children, their Son-in-Law Allard de la Dale and their first Grandchild",
+          "timespan": "1563",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "depth 6 cm",
+          "exhibitScript": "The De Moucheron Family. Antwerp school, 1563. Pierre de Moucheron (1508-1567) and his wife Isabeau de Gerbier are surrounded by their children and grandchildren. Beside Pierre: his son-in-law and sons - oldest to youngest. The daughters are standing beside their mother, also oldest to youngest. Their ages are written above their heads. Pierre de Moucheron and his equally enterprising sons were active at the start of the Dutch Golden Age. Pierre founded a dynasty of Protestant merchants and ship owners. He ran a trading company in Antwerp. When the city fell to Spain in 1585, the firm moved to Middelburg. The towns of Zeeland and Holland profited immensely from the influx of wealthy refugees from the Southern Netherlands.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221167",
+            "https://id.rijksmuseum.nl/221173",
+            "https://id.rijksmuseum.nl/221202",
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221747"
+          ],
+          "imageUrl": "https://iiif.micr.io/dSCpX/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200108304",
+          "name": "Girl in a White Kimono",
+          "timespan": "1894",
+          "artist": "George Hendrik Breitner (mentioned on object)",
+          "material": "oil on canvas",
+          "dimensions": "height 59 cm x width 57 cm x depth 11 cm",
+          "exhibitScript": "The model for this painting was called Geesje Kwak, then a sixteen-year-old housemaid from Amsterdam. She is dressed in a Japanese kimono, a popular subject for Breitner. He made thirteen paintings of girls in kimonos, inspired by Japanese prints, which he as well collected. However, for Europeans, wearing Asian clothing since long also had a sexual inference.",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211231",
+            "https://id.rijksmuseum.nl/221173",
+            "https://id.rijksmuseum.nl/2212768",
+            "https://id.rijksmuseum.nl/221595",
+            "https://id.rijksmuseum.nl/221596"
+          ],
+          "imageUrl": "https://iiif.micr.io/cQMKz/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
