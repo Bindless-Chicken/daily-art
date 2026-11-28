@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T00:36:29.412Z",
+  "generatedAt": "2026-11-28T00:34:44.870Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -11730,6 +11730,92 @@
             "https://id.rijksmuseum.nl/221596"
           ],
           "imageUrl": "https://iiif.micr.io/cQMKz/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "number": 144,
+      "title": "Daily Art #144 — Historical persons - BB - woman",
+      "answer": {
+        "id": "20028261",
+        "name": "Catharina Hendrika Horn (1841-1905). Echtgenote van de schilder",
+        "timespan": "c. 1867",
+        "artist": "Jacob Maris",
+        "material": "oil on panel",
+        "dimensions": "depth 5.4 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221173"
+        ],
+        "imageUrl": "https://iiif.micr.io/ZHksQ/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200108304",
+          "name": "Girl in a White Kimono",
+          "timespan": "1894",
+          "artist": "George Hendrik Breitner (mentioned on object)",
+          "material": "oil on canvas",
+          "dimensions": "height 59 cm x width 57 cm x depth 11 cm",
+          "exhibitScript": "The model for this painting was called Geesje Kwak, then a sixteen-year-old housemaid from Amsterdam. She is dressed in a Japanese kimono, a popular subject for Breitner. He made thirteen paintings of girls in kimonos, inspired by Japanese prints, which he as well collected. However, for Europeans, wearing Asian clothing since long also had a sexual inference.",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211231",
+            "https://id.rijksmuseum.nl/221173",
+            "https://id.rijksmuseum.nl/2212768",
+            "https://id.rijksmuseum.nl/221595",
+            "https://id.rijksmuseum.nl/221596"
+          ],
+          "imageUrl": "https://iiif.micr.io/cQMKz/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107942",
+          "name": "Portrait of a woman, possibly Maria Trip",
+          "timespan": "1639",
+          "artist": "Rembrandt van Rijn",
+          "material": "oil on panel",
+          "dimensions": "height 107 cm x width 82 cm",
+          "exhibitScript": "The sitter is likely the 20-year-old Maria Trip. She hailed from an extremely wealthy family involved in the arms trade. Here, she displays her affluence in full regalia: she wears a collar of the finest lace, a brooch with matching earrings, and a fortune in pearls.\r\nThe Chinese folding fan in her left hand was still a very rare and therefore precious accessory in 1639.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221173",
+            "https://id.rijksmuseum.nl/22129",
+            "https://id.rijksmuseum.nl/221330",
+            "https://id.rijksmuseum.nl/2219674"
+          ],
+          "imageUrl": "https://iiif.micr.io/FeurF/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027379",
+          "name": "Pierre de Moucheron (1508-67), his Wife Isabeau de Gerbier, their eighteen Children, their Son-in-Law Allard de la Dale and their first Grandchild",
+          "timespan": "1563",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "depth 6 cm",
+          "exhibitScript": "The De Moucheron Family. Antwerp school, 1563. Pierre de Moucheron (1508-1567) and his wife Isabeau de Gerbier are surrounded by their children and grandchildren. Beside Pierre: his son-in-law and sons - oldest to youngest. The daughters are standing beside their mother, also oldest to youngest. Their ages are written above their heads. Pierre de Moucheron and his equally enterprising sons were active at the start of the Dutch Golden Age. Pierre founded a dynasty of Protestant merchants and ship owners. He ran a trading company in Antwerp. When the city fell to Spain in 1585, the firm moved to Middelburg. The towns of Zeeland and Holland profited immensely from the influx of wealthy refugees from the Southern Netherlands.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221167",
+            "https://id.rijksmuseum.nl/221173",
+            "https://id.rijksmuseum.nl/221202",
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221747"
+          ],
+          "imageUrl": "https://iiif.micr.io/dSCpX/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
