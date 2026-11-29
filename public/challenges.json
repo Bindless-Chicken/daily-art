@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T00:34:44.870Z",
+  "generatedAt": "2026-11-29T00:39:19.011Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -11816,6 +11816,93 @@
             "https://id.rijksmuseum.nl/221747"
           ],
           "imageUrl": "https://iiif.micr.io/dSCpX/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "number": 145,
+      "title": "Daily Art #145 — Prospect of city, town panorama, silhouette of city",
+      "answer": {
+        "id": "200108082",
+        "name": "Gezicht op Ankara",
+        "timespan": "1700 - 1799",
+        "artist": "anonymous",
+        "material": "oil on canvas",
+        "dimensions": "depth 6.5 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221789",
+          "https://id.rijksmuseum.nl/2218319"
+        ],
+        "imageUrl": "https://iiif.micr.io/fTONy/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20027737",
+          "name": "Gezicht op Dordrecht bij zonsondergang",
+          "timespan": "c. 1700 - c. 1842",
+          "artist": "copy after Aelbert Cuyp",
+          "material": "oil on canvas",
+          "dimensions": "outer size: depth 9 cm (support incl. frame)",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221132",
+            "https://id.rijksmuseum.nl/221556",
+            "https://id.rijksmuseum.nl/221789"
+          ],
+          "imageUrl": "https://iiif.micr.io/JoaBK/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20012365",
+          "name": "Riviergezicht bij winter",
+          "timespan": "c. 1650 - c. 1655",
+          "artist": "Aert van der Neer (mentioned on object)",
+          "material": "oil on canvas",
+          "dimensions": "outer size: depth 8.7 cm (support incl. frame)",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221350",
+            "https://id.rijksmuseum.nl/221351",
+            "https://id.rijksmuseum.nl/221374",
+            "https://id.rijksmuseum.nl/221391",
+            "https://id.rijksmuseum.nl/221534",
+            "https://id.rijksmuseum.nl/221535",
+            "https://id.rijksmuseum.nl/2215590",
+            "https://id.rijksmuseum.nl/221789"
+          ],
+          "imageUrl": "https://iiif.micr.io/QkxJH/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027240",
+          "name": "Gezicht op Dordrecht vanaf Papendrecht",
+          "timespan": "1830 - 1837",
+          "artist": "Christiaan Lodewijk Willem Dreibholtz",
+          "material": "oil on canvas",
+          "dimensions": "depth 11 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221132",
+            "https://id.rijksmuseum.nl/221171",
+            "https://id.rijksmuseum.nl/221789"
+          ],
+          "imageUrl": "https://iiif.micr.io/UUQDp/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
