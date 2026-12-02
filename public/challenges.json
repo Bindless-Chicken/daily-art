@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:52:13.101Z",
+  "generatedAt": "2026-12-02T00:46:57.400Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12067,6 +12067,86 @@
             "https://id.rijksmuseum.nl/221423"
           ],
           "imageUrl": "https://iiif.micr.io/ZgRBT/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "number": 148,
+      "title": "Daily Art #148 — Pastorals, Arcadian scenes",
+      "answer": {
+        "id": "20029320",
+        "name": "Italiaans landschap met drie musicerende vrouwen",
+        "timespan": "c. 1687",
+        "artist": "Gerard de Lairesse",
+        "material": "oil on canvas",
+        "dimensions": "depth 7.5 cm",
+        "exhibitScript": "Gerard Lairesse (1641 - 1711) and Johannes Glauber (1646 - c. 1726). Italian landscape with three women making music.",
+        "tags": [
+          "https://id.rijksmuseum.nl/2214854",
+          "https://id.rijksmuseum.nl/221670"
+        ],
+        "imageUrl": "https://iiif.micr.io/QvkYj/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200109795",
+          "name": "Fluitspelende herder en vier herderinnen",
+          "timespan": "1632",
+          "artist": "Gerard van Honthorst (signed by artist)",
+          "material": "oil on canvas",
+          "dimensions": "support: height 92 cm x width 174.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211431",
+            "https://id.rijksmuseum.nl/221174",
+            "https://id.rijksmuseum.nl/221670"
+          ],
+          "imageUrl": "https://iiif.micr.io/OmzpQ/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027938",
+          "name": "Arcadian Landscape with Diana Bathing",
+          "timespan": "1680 - 1726",
+          "artist": "Johannes Glauber",
+          "material": "oil on canvas",
+          "dimensions": "depth 6 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2213361",
+            "https://id.rijksmuseum.nl/221670"
+          ],
+          "imageUrl": "https://iiif.micr.io/HaOzL/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200609465",
+          "name": "Avondstemming met herder",
+          "timespan": "c. 1855",
+          "artist": "Cornelis Lieste (signed by artist)",
+          "material": "undefined",
+          "dimensions": "height 67 cm x width 89.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221556",
+            "https://id.rijksmuseum.nl/221670"
+          ],
+          "imageUrl": "https://iiif.micr.io/esDMs/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
