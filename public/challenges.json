@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:46:57.400Z",
+  "generatedAt": "2026-12-03T00:49:13.861Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12147,6 +12147,88 @@
             "https://id.rijksmuseum.nl/221670"
           ],
           "imageUrl": "https://iiif.micr.io/esDMs/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "number": 149,
+      "title": "Daily Art #149 — Historical persons",
+      "answer": {
+        "id": "20025851",
+        "name": "Charles de Heraugières (1556-1601). Kapitein, commandant van Breda",
+        "timespan": "1590",
+        "artist": "anonymous",
+        "material": "oil on panel",
+        "dimensions": "depth 4 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/22123"
+        ],
+        "imageUrl": "https://iiif.micr.io/eMXVL/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "2001282",
+          "name": "Portrait of Philip the Fair, Duke of Burgundy",
+          "timespan": "c. 1500",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "support: depth 4.5 cm",
+          "exhibitScript": "Philip the Fair was the son of the Holy Roman Emperor Maximilian I and Mary, Duchess of Burgundy. He wears the insignia of the Order of the Golden Fleece, a small ram’s fleece on a chain. Only the most important nobles and princes could become members of the Order of the Golden Fleece.",
+          "tags": [
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221517"
+          ],
+          "imageUrl": "https://iiif.micr.io/FJRTB/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107876",
+          "name": "Giuliano & Francesco Giamberti da Sangallo Piero di Cosimo (1462–1522)",
+          "timespan": "1482 - 1485",
+          "artist": "Piero di Cosimo",
+          "material": "oil on panel",
+          "dimensions": "height 47.5 cm x width 33.5 cm",
+          "exhibitScript": "In these pendant portraits, the Florentine architect Giuliano da Sangallo is portrayed with his recently deceased father Francesco, who was a musician as well as an architect. These two panels are among the earliest examples of portraits in which the sitter’s vocation is central. The quill and compass denote architecture, the sheet of notes refers to music: both arts are based on harmony and proportion.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221205",
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221264",
+            "https://id.rijksmuseum.nl/221265",
+            "https://id.rijksmuseum.nl/221266"
+          ],
+          "imageUrl": "https://iiif.micr.io/RXrQw/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200109794",
+          "name": "Self Portrait",
+          "timespan": "1887",
+          "artist": "Vincent van Gogh",
+          "material": "undefined",
+          "dimensions": "depth 8 cm",
+          "exhibitScript": "Vincent moved to Paris in 1886, after hearing from his brother Theo about the new, colourful style of French painting. Wasting no time, he tried it out in several self-portraits. He did this mostly to avoid having to pay for a model. Using rhythmic brushstrokes in striking colours, he portrayed himself here as a fashionably dressed Parisian.",
+          "tags": [
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221328",
+            "https://id.rijksmuseum.nl/221451"
+          ],
+          "imageUrl": "https://iiif.micr.io/bTpft/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
