@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:49:13.861Z",
+  "generatedAt": "2026-12-04T00:59:58.516Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12229,6 +12229,83 @@
             "https://id.rijksmuseum.nl/221451"
           ],
           "imageUrl": "https://iiif.micr.io/bTpft/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "number": 150,
+      "title": "Daily Art #150 — (high) hill",
+      "answer": {
+        "id": "20026724",
+        "name": "Bosachtig italianiserend landschap",
+        "timespan": "c. 1750",
+        "artist": "François Boudewyns",
+        "material": "oil on paper, laid down on panel",
+        "dimensions": "outer size: height 28.7 cm x width 33.2 cm x depth 4.1 cm (support incl. frame)",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/2212688"
+        ],
+        "imageUrl": "https://iiif.micr.io/DhEUY/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20027822",
+          "name": "Landscape",
+          "timespan": "1640 - 1645",
+          "artist": "Gaspard Dughet",
+          "material": "oil on canvas",
+          "dimensions": "depth 4.8 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2212688"
+          ],
+          "imageUrl": "https://iiif.micr.io/bsUpO/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026252",
+          "name": "Berglandschap bij Boppard aan de Rijn",
+          "timespan": "1660",
+          "artist": "Herman Saftleven",
+          "material": "oil on copper",
+          "dimensions": "outersize: depth 9.5 cm (support incl. SK-L-4522)",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221171",
+            "https://id.rijksmuseum.nl/2212688"
+          ],
+          "imageUrl": "https://iiif.micr.io/ZNopF/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026514",
+          "name": "River in the Ardennes at Sunset",
+          "timespan": "1821",
+          "artist": "Henri van Assche",
+          "material": "oil on panel",
+          "dimensions": "depth 10 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221171",
+            "https://id.rijksmuseum.nl/2212688"
+          ],
+          "imageUrl": "https://iiif.micr.io/bXxcw/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
