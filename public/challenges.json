@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:35:08.101Z",
+  "generatedAt": "2026-12-06T00:37:57.701Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12387,6 +12387,94 @@
             "https://id.rijksmuseum.nl/221451"
           ],
           "imageUrl": "https://iiif.micr.io/bTpft/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "number": 152,
+      "title": "Daily Art #152 — Family group, especially parents with their child(ren)",
+      "answer": {
+        "id": "20027686",
+        "name": "'A Mother's Blessing'",
+        "timespan": "1844",
+        "artist": "Moritz Calisch",
+        "material": "oil on canvas",
+        "dimensions": "depth 9 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221202",
+          "https://id.rijksmuseum.nl/22121021"
+        ],
+        "imageUrl": "https://iiif.micr.io/aherd/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20028137",
+          "name": "'The Joy of Motherhood'",
+          "timespan": "1890",
+          "artist": "Jozef Israëls",
+          "material": "oil on canvas",
+          "dimensions": "depth 10 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221202",
+            "https://id.rijksmuseum.nl/221397",
+            "https://id.rijksmuseum.nl/22145",
+            "https://id.rijksmuseum.nl/2216441",
+            "https://id.rijksmuseum.nl/221812"
+          ],
+          "imageUrl": "https://iiif.micr.io/jVQva/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027741",
+          "name": "Groepsportret in een landschap",
+          "timespan": "c. 1638 - c. 1640",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "support: height 85.4 cm x width 114.8 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221202",
+            "https://id.rijksmuseum.nl/22150",
+            "https://id.rijksmuseum.nl/221983"
+          ],
+          "imageUrl": "https://iiif.micr.io/dhjyf/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026355",
+          "name": "Familietafereel",
+          "timespan": "1660 - 1679",
+          "artist": "Jan Havicksz. Steen",
+          "material": "oil on panel",
+          "dimensions": "depth 8 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221202",
+            "https://id.rijksmuseum.nl/221246",
+            "https://id.rijksmuseum.nl/2214843",
+            "https://id.rijksmuseum.nl/2214878",
+            "https://id.rijksmuseum.nl/221525",
+            "https://id.rijksmuseum.nl/2215282",
+            "https://id.rijksmuseum.nl/221946"
+          ],
+          "imageUrl": "https://iiif.micr.io/zJfXH/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
