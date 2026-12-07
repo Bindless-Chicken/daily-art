@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:37:57.701Z",
+  "generatedAt": "2026-12-07T00:38:13.638Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12475,6 +12475,82 @@
             "https://id.rijksmuseum.nl/221946"
           ],
           "imageUrl": "https://iiif.micr.io/zJfXH/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "number": 153,
+      "title": "Daily Art #153 — (story of) Diana (Artemis)",
+      "answer": {
+        "id": "200111833",
+        "name": "Five-part Ceiling Decoration for the Great Hall of Soestdijk Palace",
+        "timespan": "c. 1676 - c. 1682",
+        "artist": "Gerard de Lairesse",
+        "material": "oil on canvas",
+        "dimensions": "diameter 280 cm",
+        "exhibitScript": "De Lairesse painted this ceiling for the Great Hall of Soestdijk Palace, which William III used as his hunting lodge at the time. The scene of Diana, the goddess of the hunt, alludes to this. De Lairesse extended the architecture of the hall with this illusionistic painting of a richly decorated dome. The decorative programme of the hall thus constituted a unity, an ambition that would set the tone for art of the 18th century.",
+        "tags": [
+          "https://id.rijksmuseum.nl/2211351"
+        ],
+        "imageUrl": "https://iiif.micr.io/GRtBG/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200539651",
+          "name": "Onderdeel (rechtsonder) van een plafondschildering met als hoofdvoorstelling Diana en haar gezellinnen",
+          "timespan": "c. 1676 - c. 1682",
+          "artist": "Gerard de Lairesse",
+          "material": "oil on canvas",
+          "dimensions": "height 290.5 cm x width 394.5 cm x depth 4 cm x weight 60 kg",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211351"
+          ],
+          "imageUrl": "https://iiif.micr.io/aAaro/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200108183",
+          "name": "Bacchus en zijn gevolg bieden Diana wijn en fruit aan",
+          "timespan": "c. 1617 - 1625",
+          "artist": "Hendrik van Balen (I)",
+          "material": "oil on panel",
+          "dimensions": "outer size: depth 5.5 cm (support incl. frame)",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211351",
+            "https://id.rijksmuseum.nl/2211724"
+          ],
+          "imageUrl": "https://iiif.micr.io/HFzyu/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200539653",
+          "name": "Onderdeel (rechtsboven) van een plafondschildering met als hoofdvoorstelling Diana en haar gezellinnen",
+          "timespan": "c. 1676 - c. 1682",
+          "artist": "Gerard de Lairesse",
+          "material": "oil on canvas",
+          "dimensions": "height 290.5 cm x width 394.5 cm x depth 4 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211351"
+          ],
+          "imageUrl": "https://iiif.micr.io/SbSTZ/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
