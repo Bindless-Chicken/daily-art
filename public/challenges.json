@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:38:13.638Z",
+  "generatedAt": "2026-12-08T00:35:06.753Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12551,6 +12551,93 @@
             "https://id.rijksmuseum.nl/2211351"
           ],
           "imageUrl": "https://iiif.micr.io/SbSTZ/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "number": 154,
+      "title": "Daily Art #154 — Historical persons not known by name",
+      "answer": {
+        "id": "20027362",
+        "name": "Portrait of a Man",
+        "timespan": "1723",
+        "artist": "Cornelis Troost",
+        "material": "oil on canvas",
+        "dimensions": "depth 6 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221981"
+        ],
+        "imageUrl": "https://iiif.micr.io/jUXaD/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20027823",
+          "name": "Portrait of a Botanist",
+          "timespan": "1603",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "depth 10.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/22116820",
+            "https://id.rijksmuseum.nl/2211869",
+            "https://id.rijksmuseum.nl/2215855",
+            "https://id.rijksmuseum.nl/2216640",
+            "https://id.rijksmuseum.nl/22189",
+            "https://id.rijksmuseum.nl/221981"
+          ],
+          "imageUrl": "https://iiif.micr.io/BkPUx/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "2006415",
+          "name": "Family Portrait",
+          "timespan": "1627",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "height 122 cm x width 191 cm",
+          "exhibitScript": "Praying together and thanking God for our daily bread: just as it should be. This family’s faith is as resolute as the immaculately starched folds in the tablecloth. And it is prosperous, as indicated by the little Chinese dish with strawberries and the full saltcellar on the table (salt was expensive). The Word of God is paramount, as for all Protestants. The vine along the wall refers to Psalm 128: ‘Blessed are all who walk in obedience to the Lord; you will eat the fruit of your labour; blessings and prosperity will be yours.’",
+          "tags": [
+            "https://id.rijksmuseum.nl/221547",
+            "https://id.rijksmuseum.nl/221793",
+            "https://id.rijksmuseum.nl/221981",
+            "https://id.rijksmuseum.nl/221983"
+          ],
+          "imageUrl": "https://iiif.micr.io/cuByM/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20015053",
+          "name": "Portrait of an African Man",
+          "timespan": "c. 1525 - c. 1530",
+          "artist": "Jan Jansz Mostaert",
+          "material": "oil on panel",
+          "dimensions": "painted surface: height 30 cm x width 20.3 cm",
+          "exhibitScript": "This is the only known portrait of a black man in early European painting. He may have served at the Brussels court of Emperor Charles V, who had a black archer called Christophle le More among his bodyguards. The badge of the Virgin on his cap is a souvenir of a pilgrimage to Halle (Brabant), a favourite destination of pilgrims from the Brussels court.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221175",
+            "https://id.rijksmuseum.nl/221193",
+            "https://id.rijksmuseum.nl/221275",
+            "https://id.rijksmuseum.nl/2216433",
+            "https://id.rijksmuseum.nl/221981"
+          ],
+          "imageUrl": "https://iiif.micr.io/GQZmT/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
