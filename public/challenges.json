@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:35:06.753Z",
+  "generatedAt": "2026-12-09T00:35:52.057Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12638,6 +12638,85 @@
             "https://id.rijksmuseum.nl/221981"
           ],
           "imageUrl": "https://iiif.micr.io/GQZmT/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "number": 155,
+      "title": "Daily Art #155 — Historical persons",
+      "answer": {
+        "id": "20025785",
+        "name": "Johan Maurits (1604-79), graaf van Nassau-Siegen. Gouverneur van Brazilië",
+        "timespan": "1670 - 1680",
+        "artist": "Michiel van Musscher",
+        "material": "oil on copper",
+        "dimensions": "depth 3.3 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/2211131",
+          "https://id.rijksmuseum.nl/22123"
+        ],
+        "imageUrl": "https://iiif.micr.io/zQrgS/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20025900",
+          "name": "Portrait of Johan van Ceters (1602-29)",
+          "timespan": "after c. 1650",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "outer size: depth 4.3 cm (support incl. frame)",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/22123"
+          ],
+          "imageUrl": "https://iiif.micr.io/Lxhhr/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "2001282",
+          "name": "Portrait of Philip the Fair, Duke of Burgundy",
+          "timespan": "c. 1500",
+          "artist": "anonymous",
+          "material": "oil on panel",
+          "dimensions": "support: depth 4.5 cm",
+          "exhibitScript": "Philip the Fair was the son of the Holy Roman Emperor Maximilian I and Mary, Duchess of Burgundy. He wears the insignia of the Order of the Golden Fleece, a small ram’s fleece on a chain. Only the most important nobles and princes could become members of the Order of the Golden Fleece.",
+          "tags": [
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221517"
+          ],
+          "imageUrl": "https://iiif.micr.io/FJRTB/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200109794",
+          "name": "Self Portrait",
+          "timespan": "1887",
+          "artist": "Vincent van Gogh",
+          "material": "undefined",
+          "dimensions": "depth 8 cm",
+          "exhibitScript": "Vincent moved to Paris in 1886, after hearing from his brother Theo about the new, colourful style of French painting. Wasting no time, he tried it out in several self-portraits. He did this mostly to avoid having to pay for a model. Using rhythmic brushstrokes in striking colours, he portrayed himself here as a fashionably dressed Parisian.",
+          "tags": [
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221328",
+            "https://id.rijksmuseum.nl/221451"
+          ],
+          "imageUrl": "https://iiif.micr.io/bTpft/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
