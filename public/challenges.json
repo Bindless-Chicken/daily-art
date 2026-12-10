@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:35:52.057Z",
+  "generatedAt": "2026-12-10T00:41:13.272Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12717,6 +12717,87 @@
             "https://id.rijksmuseum.nl/221451"
           ],
           "imageUrl": "https://iiif.micr.io/bTpft/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "number": 156,
+      "title": "Daily Art #156 — Colonial governor",
+      "answer": {
+        "id": "20027949",
+        "name": "Portrait of Petrus Albertus van der Parra, Governor-General of the Dutch East India Company",
+        "timespan": "c. 1762",
+        "artist": "anonymous",
+        "material": "undefined",
+        "dimensions": "depth 9.5 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/2211131",
+          "https://id.rijksmuseum.nl/22123",
+          "https://id.rijksmuseum.nl/221712"
+        ],
+        "imageUrl": "https://iiif.micr.io/AyUgX/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200109983",
+          "name": "Portrait of Diederik van Durven, Governor-General of the Dutch East Indies",
+          "timespan": "1729 - 1736",
+          "artist": "Hendrik van den Bosch",
+          "material": "oil on panel",
+          "dimensions": "height 98.5 cm x width 80.5 cm",
+          "exhibitScript": "The highest-ranking Dutch East India Company (VOC) official in Asia was the governor-general. He presided in the Castle of Batavia (now Jakarta, Indonesia), a fort built by the Dutch. The assembly hall in the Castle of Batavia was the centre of Dutch power in Asia. The walls were hung with portraits of all of the governors-general. Most of the 18th-century examples shown here were painted in Asia, often by anony¬mous artists.",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211131",
+            "https://id.rijksmuseum.nl/22123",
+            "https://id.rijksmuseum.nl/221712"
+          ],
+          "imageUrl": "https://iiif.micr.io/hQqXq/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20025884",
+          "name": "Portrait of Jan van Riebeeck (1619-77). Commander of the Cape of Good Hope and of Malacca and Secretary of the High Government of Batavia",
+          "timespan": "c. 1660",
+          "artist": "anonymous",
+          "material": "oil on canvas",
+          "dimensions": "depth 10 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211131",
+            "https://id.rijksmuseum.nl/22123"
+          ],
+          "imageUrl": "https://iiif.micr.io/CkWxk/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20028655",
+          "name": "Hendrik Merkus baron de Kock (1779-1845). Legercommandant en na 1826 luitenant-gouverneur-generaal",
+          "timespan": "1826 - 1857",
+          "artist": "Cornelis Kruseman (mentioned on object)",
+          "material": "oil on canvas",
+          "dimensions": "depth 10.3 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211131",
+            "https://id.rijksmuseum.nl/22123"
+          ],
+          "imageUrl": "https://iiif.micr.io/iMSmi/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
