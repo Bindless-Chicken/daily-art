@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:41:13.272Z",
+  "generatedAt": "2026-12-11T00:40:21.258Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12798,6 +12798,82 @@
             "https://id.rijksmuseum.nl/22123"
           ],
           "imageUrl": "https://iiif.micr.io/iMSmi/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "number": 157,
+      "title": "Daily Art #157 — Anonymous historical person portrayed - BB - woman",
+      "answer": {
+        "id": "20027885",
+        "name": "Portrait of a young Woman",
+        "timespan": "1480 - 1499",
+        "artist": "anonymous",
+        "material": "oil on panel",
+        "dimensions": "depth 11 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/2217563"
+        ],
+        "imageUrl": "https://iiif.micr.io/YyGEU/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20028521",
+          "name": "Portrait of a Woman",
+          "timespan": "1740 - 1760",
+          "artist": "anonymous",
+          "material": "oil on canvas",
+          "dimensions": "depth 9.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2217563"
+          ],
+          "imageUrl": "https://iiif.micr.io/BSZMI/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026853",
+          "name": "Portrait of a Woman",
+          "timespan": "1667",
+          "artist": "Herman Verelst",
+          "material": "oil on canvas",
+          "dimensions": "depth 8 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2217563"
+          ],
+          "imageUrl": "https://iiif.micr.io/GbzKy/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026219",
+          "name": "A Young Woman with a Book",
+          "timespan": "1756 - 1762",
+          "artist": "Pietro Rotari",
+          "material": "oil on canvas",
+          "dimensions": "depth 5.9 cm",
+          "exhibitScript": "Pietro Rotari (1707 - 1762). A young Woman with a Book, c. 1756 - 1762. Bequest of J.W. Edwin vom Rath, 1941.",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211146",
+            "https://id.rijksmuseum.nl/2217563"
+          ],
+          "imageUrl": "https://iiif.micr.io/PEqqD/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
