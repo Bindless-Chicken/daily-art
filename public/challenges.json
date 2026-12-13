@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:41:07.734Z",
+  "generatedAt": "2026-12-13T00:45:09.779Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -12955,6 +12955,88 @@
             "https://id.rijksmuseum.nl/221451"
           ],
           "imageUrl": "https://iiif.micr.io/bTpft/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "number": 159,
+      "title": "Daily Art #159 — Sailing-ship, sailing-boat",
+      "answer": {
+        "id": "20026476",
+        "name": "Het admiraalzeilen op het IJ voor Amsterdam",
+        "timespan": "1701",
+        "artist": "Abraham Alewijn (1673-1735)",
+        "material": "oil on panel",
+        "dimensions": "depth 9.5 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221132",
+          "https://id.rijksmuseum.nl/22119897"
+        ],
+        "imageUrl": "https://iiif.micr.io/HRfPG/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "200108359",
+          "name": "A Ship on the High Seas Caught by a Squall, Known as ‘The Gust’",
+          "timespan": "c. 1680",
+          "artist": "Willem van de Velde (II)",
+          "material": "oil on canvas",
+          "dimensions": "height 77 cm x width 63.5 cm x height 90.5 cm x width 78.5 cm x depth 6.5 cm",
+          "exhibitScript": "This large, 70-gun British warship is in distress. A fierce gust of wind has broken one of its masts, and a sail has come loose. In 1672, Willem van de Velde II, together with his father, who was also a marine painter, entered the service of the English court. He made this painting and its companion, The Cannon Shot, in England.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221132",
+            "https://id.rijksmuseum.nl/221541"
+          ],
+          "imageUrl": "https://iiif.micr.io/eBrWZ/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107793",
+          "name": "The Naval Battle near Livorno, 14 March 1653",
+          "timespan": "1653 - 1664",
+          "artist": "Reinier Zeeman",
+          "material": "oil on canvas",
+          "dimensions": "height 142 cm x width 225 cm",
+          "exhibitScript": "A painted sheet of paper at the lower left describes the subject: the battle between the Dutch and English fleets off the Italian port of Livorno (Leghorn). Victory brought the Dutch control over trade in the Mediterranean. Nooms almost certainly painted the canvas for the Chamber of Levantine Trade in Amsterdam.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221132",
+            "https://id.rijksmuseum.nl/221228"
+          ],
+          "imageUrl": "https://iiif.micr.io/apxGf/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200108398",
+          "name": "The Trekvliet Shipping Canal near Rijswijk, known as the ‘View near the Geest Bridge’",
+          "timespan": "1868",
+          "artist": "Johan Hendrik Weissenbruch (mentioned on object)",
+          "material": "oil on panel",
+          "dimensions": "height 31 cm x width 50 cm",
+          "exhibitScript": "A tranquil landscape executed in bright colours: this early painting by Weissenbruch is still very Romantic in feel. Yet unlike the Romantic painters, Weissenbruch did not alter reality to suit his imagination, but gave a topographically accurate representation. The Trekvliet Canal linked The Hague with the neighbouring villages of Rijswijk and Voorburg. In the distance at left is the tower of De Binckhorst Castle, and the windmill called the Laakmolen at right.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221132",
+            "https://id.rijksmuseum.nl/221280",
+            "https://id.rijksmuseum.nl/221339",
+            "https://id.rijksmuseum.nl/221352",
+            "https://id.rijksmuseum.nl/221654"
+          ],
+          "imageUrl": "https://iiif.micr.io/GQOcv/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
