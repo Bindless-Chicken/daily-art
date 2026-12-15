@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:45:01.689Z",
+  "generatedAt": "2026-12-15T00:41:25.759Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -13117,6 +13117,84 @@
             "https://id.rijksmuseum.nl/221325"
           ],
           "imageUrl": "https://iiif.micr.io/OzDjp/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "number": 161,
+      "title": "Daily Art #161 — Madonna: i.e. Mary with the Christ-child",
+      "answer": {
+        "id": "20026466",
+        "name": "Heilige maagd met kind",
+        "timespan": "c. 1600",
+        "artist": "anonymous",
+        "material": "undefined",
+        "dimensions": "depth 6.5 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/2211336"
+        ],
+        "imageUrl": "https://iiif.micr.io/BbDFo/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20028973",
+          "name": "Black Madonna",
+          "timespan": "1650 - 1699",
+          "artist": "anonymous",
+          "material": "undefined",
+          "dimensions": "diameter 7.5 cm x depth 2.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211336"
+          ],
+          "imageUrl": "https://iiif.micr.io/KkAKe/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200109040",
+          "name": "Drieluik met Maria en kind, Johannes de Evangelist (linker luik) en Maria Magdalena (rechter luik)",
+          "timespan": "c. 1505 - c. 1525",
+          "artist": "Jan Provoost",
+          "material": "oil on panel",
+          "dimensions": "frame: height 58 cm x width 45 cm x height 57.7 cm x width 22.3 cm x height 57.4 cm x width 22.3 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211273",
+            "https://id.rijksmuseum.nl/2211336",
+            "https://id.rijksmuseum.nl/22118512",
+            "https://id.rijksmuseum.nl/221873"
+          ],
+          "imageUrl": "https://iiif.micr.io/OSdkX/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107816",
+          "name": "Maria met kind",
+          "timespan": "c. 1520 - c. 1530",
+          "artist": "workshop of Bernard van Orley",
+          "material": "oil on panel",
+          "dimensions": "support: height 37 cm x width 27.8 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211336"
+          ],
+          "imageUrl": "https://iiif.micr.io/QjyVP/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
