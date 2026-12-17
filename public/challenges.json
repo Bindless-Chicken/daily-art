@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:35:03.030Z",
+  "generatedAt": "2026-12-17T00:32:12.752Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -13271,6 +13271,85 @@
             "https://id.rijksmuseum.nl/221382"
           ],
           "imageUrl": "https://iiif.micr.io/DOJyj/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "number": 163,
+      "title": "Daily Art #163 — Forest, wood",
+      "answer": {
+        "id": "20027269",
+        "name": "View in the Bentheim Forest",
+        "timespan": "1870",
+        "artist": "George Andries Roth",
+        "material": "oil on canvas",
+        "dimensions": "depth 11.5 cm",
+        "exhibitScript": "This landscape is clearly constructed and painted in detail. You can see everything very distinctly: the ground, the trees, the sky. The light falls in such a way that two elements stand out: the majestic tree on the left, and the woodworkers on the right. The people are tiny next to nature itself, presented here as larger and stronger than them.",
+        "tags": [
+          "https://id.rijksmuseum.nl/221346"
+        ],
+        "imageUrl": "https://iiif.micr.io/SrYoc/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20027755",
+          "name": "Sneeuwlandschap",
+          "timespan": "1845",
+          "artist": "Alexander Joseph Daiwaille",
+          "material": "oil on canvas",
+          "dimensions": "depth 9.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221346",
+            "https://id.rijksmuseum.nl/221351",
+            "https://id.rijksmuseum.nl/221456"
+          ],
+          "imageUrl": "https://iiif.micr.io/Cewyx/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027670",
+          "name": "Rest on the Flight into Egypt",
+          "timespan": "1600 - 1699",
+          "artist": "manner of Jan Brueghel (I)",
+          "material": "undefined",
+          "dimensions": "height 20.5 cm x width 15.5 cm x depth 1.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221123",
+            "https://id.rijksmuseum.nl/221346",
+            "https://id.rijksmuseum.nl/2215229"
+          ],
+          "imageUrl": "https://iiif.micr.io/XQIIf/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200108394",
+          "name": "Bosgezicht nabij Barbizon",
+          "timespan": "1900",
+          "artist": "Johan Hendrik Weissenbruch",
+          "material": "oil on canvas",
+          "dimensions": "height 48.5 cm x width 64 cm",
+          "exhibitScript": "The Barbizon artists’ colony was located on the edge of the forest of Fontainebleau, southeast of Paris. Barbizon painters exerted a major influence on the Hague School. For this reason, Weissenbruch made a pilgrimage there for his only trip abroad, which he made at the ripe age of 76! He portrayed the characteristic birch forest, with a painter leaning against a boulder while sketching.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221346"
+          ],
+          "imageUrl": "https://iiif.micr.io/oZLfA/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
