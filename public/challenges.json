@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:33:26.426Z",
+  "generatedAt": "2026-12-21T00:38:38.695Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -13599,6 +13599,88 @@
             "https://id.rijksmuseum.nl/221645"
           ],
           "imageUrl": "https://iiif.micr.io/TwvEJ/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "number": 167,
+      "title": "Daily Art #167 — Writer, poet, author",
+      "answer": {
+        "id": "200107787",
+        "name": "Portrait of Constantijn Huygens (1596-1687)",
+        "timespan": "1672",
+        "artist": "Caspar Netscher",
+        "material": "oil on panel",
+        "dimensions": "height 27 cm x width 23 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/22123",
+          "https://id.rijksmuseum.nl/2214737"
+        ],
+        "imageUrl": "https://iiif.micr.io/xtDbB/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20026272",
+          "name": "De dichter op het feest der dieren gekroond door twee apen",
+          "timespan": "1623",
+          "artist": "workshop of Roelant Savery",
+          "material": "oil on canvas",
+          "dimensions": "depth 6 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211401",
+            "https://id.rijksmuseum.nl/2211523",
+            "https://id.rijksmuseum.nl/221166",
+            "https://id.rijksmuseum.nl/2212009",
+            "https://id.rijksmuseum.nl/2214737"
+          ],
+          "imageUrl": "https://iiif.micr.io/tbNHF/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107834",
+          "name": "Balthasar Bekker (1634-98). Predikant en letterkundige te Amsterdam",
+          "timespan": "1700 - 1732",
+          "artist": "Arnoud van Halen",
+          "material": "undefined",
+          "dimensions": "height 11 cm x width 9.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221258",
+            "https://id.rijksmuseum.nl/2214737"
+          ],
+          "imageUrl": "https://iiif.micr.io/fuLxv/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107850",
+          "name": "Jacob Heiblocq (1623-90). Rector van de Latijnse school te Amsterdam",
+          "timespan": "1700 - 1732",
+          "artist": "Arnoud van Halen",
+          "material": "undefined",
+          "dimensions": "height 11 cm x width 9.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221258",
+            "https://id.rijksmuseum.nl/2214737"
+          ],
+          "imageUrl": "https://iiif.micr.io/mnyan/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
