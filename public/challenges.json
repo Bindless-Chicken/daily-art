@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:38:38.695Z",
+  "generatedAt": "2026-12-22T00:32:35.790Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -13681,6 +13681,88 @@
             "https://id.rijksmuseum.nl/2214737"
           ],
           "imageUrl": "https://iiif.micr.io/mnyan/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "number": 168,
+      "title": "Daily Art #168 — Pier, quay, wharf",
+      "answer": {
+        "id": "20026547",
+        "name": "De scheepstimmerwerf der Admiraliteit van Amsterdam",
+        "timespan": "1655 - 1660",
+        "artist": "Ludolf Bakhuysen",
+        "material": "pen on panel",
+        "dimensions": "depth 6 cm",
+        "exhibitScript": "The shipyard of the Amsterdam Admiralty by Ludolf Bakhuysen, c. 1660 Three man-of-war are under construction in the Admiralty shipyard. In the background is the central depot where provisions for the fleet were stored. After 1650 the harbourcomplex at Amsterdam was extended for the Admiralty, which had one of the largest workforces in the city.",
+        "tags": [
+          "https://id.rijksmuseum.nl/22123045",
+          "https://id.rijksmuseum.nl/221524"
+        ],
+        "imageUrl": "https://iiif.micr.io/GszLO/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20015877",
+          "name": "A Waterside Ruin in Italy",
+          "timespan": "1640 - 1652",
+          "artist": "Jan Asselijn",
+          "material": "oil on panel",
+          "dimensions": "height 54.5 cm x width 48 cm",
+          "exhibitScript": "A favourite motif of the Italianates was a small harbour on the Mediterranean Sea with a crumbling quay and a ruin. At right are an African man and a couple of Turkish traders. At the left, a man in northern European clothing gestures out to sea. Overseas trade stimulated an interest for such scenes among Dutch collectors, even though the views were imaginary.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221523",
+            "https://id.rijksmuseum.nl/221524"
+          ],
+          "imageUrl": "https://iiif.micr.io/qsBvy/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026541",
+          "name": "Dutch Ships in the Roads of Texel; in the middle the 'Gouden Leeuw',  the Flagship of Cornelis Tromp",
+          "timespan": "1671",
+          "artist": "Ludolf Bakhuysen",
+          "material": "oil on canvas",
+          "dimensions": "depth 7.5 cm",
+          "exhibitScript": "Marines embarking on the Texel roads by Ludolf Bakhuysen, 1671. Large ships sailed from the harbours of the Zuiderzee to Texel with a minimal crew and provisions. At Texel they took on water and victuals, and here the sailors, soldiers and officers embarked. A unit of marines led by their commander on the beach is marching towards the harbour pier. Boats are ready to ferry them to the warships. A high-ranking officer and his wife are watching the activity from a low dune. He is wearing a gold-embroidered sash with sword and is pointing out the ships lying at anchor with his walkingstick. In 1665 Baron Joseph van Gendt was given command of the marine company. Perhaps this is the man with the walkingstick.",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211003",
+            "https://id.rijksmuseum.nl/22110347",
+            "https://id.rijksmuseum.nl/221132",
+            "https://id.rijksmuseum.nl/221524",
+            "https://id.rijksmuseum.nl/2215791"
+          ],
+          "imageUrl": "https://iiif.micr.io/kYfMG/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026618",
+          "name": "De scheepstimmerwerf 'D'Hollandsche Tuin' op het Bickers Eiland te Amsterdam.",
+          "timespan": "1823",
+          "artist": "Pieter Godfried Bertichen",
+          "material": "undefined",
+          "dimensions": "depth 5.7 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221524",
+            "https://id.rijksmuseum.nl/2215709"
+          ],
+          "imageUrl": "https://iiif.micr.io/VEMtM/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
