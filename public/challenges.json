@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:32:35.790Z",
+  "generatedAt": "2026-12-23T00:32:12.236Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -13763,6 +13763,84 @@
             "https://id.rijksmuseum.nl/2215709"
           ],
           "imageUrl": "https://iiif.micr.io/VEMtM/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "number": 169,
+      "title": "Daily Art #169 — Meadow, pasture",
+      "answer": {
+        "id": "20026629",
+        "name": "Cows at a pond",
+        "timespan": "1860 - 1865",
+        "artist": "Gerard Bilders (signed by artist)",
+        "material": "oil on panel",
+        "dimensions": "depth 7.8 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221130",
+          "https://id.rijksmuseum.nl/221239"
+        ],
+        "imageUrl": "https://iiif.micr.io/wArcc/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20026628",
+          "name": "Cows in the Meadow",
+          "timespan": "1860 - 1865",
+          "artist": "Gerard Bilders",
+          "material": "oil on canvas",
+          "dimensions": "depth 13.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221130",
+            "https://id.rijksmuseum.nl/221239"
+          ],
+          "imageUrl": "https://iiif.micr.io/EEcKp/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026074",
+          "name": "Four young bulls in a meadow",
+          "timespan": "1651",
+          "artist": "Paulus Potter",
+          "material": "oil on panel",
+          "dimensions": "height 25 cm x width 30.1 cm x depth 1.1 cm",
+          "exhibitScript": "Paulus Potter was the first painter to give Dutch cattle a leading role in his work. In this painting, four young bulls\r\nstand out sharply against a cloudy grey sky. Their heavy bodies cast dark shadows. The sinewy animals appear even more impressive because of Potter’s low vantage point.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221126",
+            "https://id.rijksmuseum.nl/221239"
+          ],
+          "imageUrl": "https://iiif.micr.io/PRLug/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20027599",
+          "name": "Bloeiende weide",
+          "timespan": "1913",
+          "artist": "Egbert Rubertus Derk Schaap",
+          "material": "oil on canvas",
+          "dimensions": "depth 10.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221239"
+          ],
+          "imageUrl": "https://iiif.micr.io/USxBU/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
