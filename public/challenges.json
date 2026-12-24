@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:32:12.236Z",
+  "generatedAt": "2026-12-24T00:34:29.384Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -13841,6 +13841,90 @@
             "https://id.rijksmuseum.nl/221239"
           ],
           "imageUrl": "https://iiif.micr.io/USxBU/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "number": 170,
+      "title": "Daily Art #170 — Still life of related objects",
+      "answer": {
+        "id": "20015030",
+        "name": "Still Life with Dead Hare and Partridges",
+        "timespan": "1717",
+        "artist": "Dirk Valkenburg (mentioned on object)",
+        "material": "oil on canvas",
+        "dimensions": "depth 11.5 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221327",
+          "https://id.rijksmuseum.nl/221679",
+          "https://id.rijksmuseum.nl/221729"
+        ],
+        "imageUrl": "https://iiif.micr.io/zmnQO/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20026435",
+          "name": "Still Life with Flowers",
+          "timespan": "1789",
+          "artist": "Harmanus Uppink (mentioned on object)",
+          "material": "oil on canvas",
+          "dimensions": "depth 6.5 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221107",
+            "https://id.rijksmuseum.nl/2211248",
+            "https://id.rijksmuseum.nl/221327",
+            "https://id.rijksmuseum.nl/221532"
+          ],
+          "imageUrl": "https://iiif.micr.io/MRRMU/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200109472",
+          "name": "Still Life with Books in a Niche",
+          "timespan": "1442 - 1445",
+          "artist": "Barthélémy d'Eyck",
+          "material": "undefined",
+          "dimensions": "height 30 cm x width 56 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221308",
+            "https://id.rijksmuseum.nl/221327",
+            "https://id.rijksmuseum.nl/22134"
+          ],
+          "imageUrl": "https://iiif.micr.io/SUcCV/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "20026960",
+          "name": "Schelpen en zeegewassen",
+          "timespan": "1809",
+          "artist": "Henricus Franciscus Wiertz (mentioned on object)",
+          "material": "oil on canvas",
+          "dimensions": "depth 9.3 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/2211470",
+            "https://id.rijksmuseum.nl/221327",
+            "https://id.rijksmuseum.nl/2215699"
+          ],
+          "imageUrl": "https://iiif.micr.io/HHQyk/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
