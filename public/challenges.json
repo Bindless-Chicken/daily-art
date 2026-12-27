@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:32:27.857Z",
+  "generatedAt": "2026-12-27T00:35:04.176Z",
   "challenges": [
     {
       "date": "2026-07-01",
@@ -14091,6 +14091,90 @@
             "https://id.rijksmuseum.nl/221451"
           ],
           "imageUrl": "https://iiif.micr.io/bTpft/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "number": 173,
+      "title": "Daily Art #173 — Girl (child between toddler and youth)",
+      "answer": {
+        "id": "20027563",
+        "name": "Meisje aan de piano",
+        "timespan": "c. 1889",
+        "artist": "Jacob Maris",
+        "material": "oil on canvas",
+        "dimensions": "depth 11 cm",
+        "exhibitScript": "undefined",
+        "tags": [
+          "https://id.rijksmuseum.nl/221304",
+          "https://id.rijksmuseum.nl/221726"
+        ],
+        "imageUrl": "https://iiif.micr.io/iBtTf/full/max/0/default.jpg",
+        "origin": {
+          "name": "Rijksmuseum",
+          "url": "https://www.rijksmuseum.nl/"
+        }
+      },
+      "options": [
+        {
+          "id": "20027584",
+          "name": "'The Little Seamstress'",
+          "timespan": "1850 - 1888",
+          "artist": "Jozef Israëls",
+          "material": "oil on canvas",
+          "dimensions": "depth 13 cm",
+          "exhibitScript": "undefined",
+          "tags": [
+            "https://id.rijksmuseum.nl/221304",
+            "https://id.rijksmuseum.nl/221812"
+          ],
+          "imageUrl": "https://iiif.micr.io/JUkbH/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107931",
+          "name": "Still Life with Dead Peacocks",
+          "timespan": "c. 1639",
+          "artist": "Rembrandt van Rijn",
+          "material": "oil on canvas",
+          "dimensions": "height 145 cm x width 135.5 cm",
+          "exhibitScript": "In Rembrandt’s time, peacocks were eaten by the well-to-do: the meat was incorporated into meat pies, among other dishes. Immediately after being killed, the birds were hung to bleed out, as Rembrandt shows us in this storeroom. He was doubtless captivated by the plumage’s splendid marks, the riot of colours: blue, green and yellow ochre.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221304",
+            "https://id.rijksmuseum.nl/221314",
+            "https://id.rijksmuseum.nl/221315"
+          ],
+          "imageUrl": "https://iiif.micr.io/vBXKy/full/max/0/default.jpg",
+          "origin": {
+            "name": "Rijksmuseum",
+            "url": "https://www.rijksmuseum.nl/"
+          }
+        },
+        {
+          "id": "200107928",
+          "name": "Officers and other civic guardsmen of District II in Amsterdam, under the command of Captain Frans Banninck Cocq and Lieutenant Willem van Ruytenburch, known as ‘The Night Watch’",
+          "timespan": "1642",
+          "artist": "Rembrandt van Rijn",
+          "material": "oil on canvas",
+          "dimensions": "height 379.5 cm x width 453.5 cm x weight 337 kg x weight 170 kg",
+          "exhibitScript": "Rembrandt’s largest, most famous canvas was made for the Arquebusiers guild hall. This was one of several halls of Amsterdam’s civic guard, the city’s militia and police. Rembrandt was the first to paint figures in a group portrait actually doing something. The captain, dressed in black, is telling his lieutenant to start the company marching. The guardsmen are getting into formation. Rembrandt used the light to focus on particular details, like the captain’s gesturing hand and the young girl in the background. She was the company mascot.",
+          "tags": [
+            "https://id.rijksmuseum.nl/221303",
+            "https://id.rijksmuseum.nl/221304",
+            "https://id.rijksmuseum.nl/221305",
+            "https://id.rijksmuseum.nl/221306",
+            "https://id.rijksmuseum.nl/221307",
+            "https://id.rijksmuseum.nl/22192"
+          ],
+          "imageUrl": "https://iiif.micr.io/PJEZO/full/max/0/default.jpg",
           "origin": {
             "name": "Rijksmuseum",
             "url": "https://www.rijksmuseum.nl/"
